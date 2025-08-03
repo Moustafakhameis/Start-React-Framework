@@ -1,0 +1,48 @@
+.contact {
+    background-color: #FFFFFF;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+.titleBoxColor {
+    color: rgb(44, 62, 80);
+}
+
+.lineLeft{
+    width: 80px;
+    height: 4px;
+    background-color:  rgb(44, 62, 80);
+    margin: 20px 0;
+}
+
+.lineRight{
+    width: 80px;
+    height: 4px;
+    background-color: rgb(44, 62, 80);
+    margin: 20px 0;
+}
+
+
+.inputBorder {
+    border: none;
+    border-bottom: 1px solid rgba(0,0 ,0 , 0.1);
+    border-radius: 5px;
+}
+.inputBorder:focus {
+    outline: none;
+    box-shadow: none;
+    border: none;
+    border-bottom: 1px solid rgba(0,0 ,0 , 0.1);
+}
+
+
+.buttonAnimate {
+  transition: transform 0.1s ease;
+    background-color: #1abc9c;
+    border: none;
+    padding: 9px 18px;
+}
+
+.buttonAnimate:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,18 @@
+.top {
+    background-color: #2C3E50;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+}
+
+.topWidth {
+    width: calc(100% / 3);
+}
+
+
+
+
+.bottom {
+    background-color: #1A252F;
+}

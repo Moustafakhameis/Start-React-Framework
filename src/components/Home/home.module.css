@@ -1,0 +1,26 @@
+.home{
+    background-color: #1abc9c;
+    color: white;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+
+.lineLeft{
+    width: 80px;
+    height: 4px;
+    background-color: white;
+    margin: 20px 0;
+}
+
+.lineRight{
+    width: 80px;
+    height: 4px;
+    background-color: white;
+    margin: 20px 0;
+}
+
+
+.avatar{
+    width: 250px;
+}
